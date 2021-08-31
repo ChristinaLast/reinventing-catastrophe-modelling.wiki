@@ -41,7 +41,7 @@ The achievement of these technical objectives would be completed through two-wee
     - construction material
     - valuation for buildings (outside of Japan, to get variety of building materials and architectural styles).
   - [ ] **Sprint 6**: Implement MLOps tool for model experimentation (e.g. mlflow)
-  - [ ] **Sprint 7**: Adjust previous modelling approaches (see [here](https://arxiv.org/pdf/1807.07155.pdf) and [here])(https://www.nature.com/articles/s41598-019-42036-w) to classify building valuations (pre-hazard) with training data labels from Sprint 5.
+  - [ ] **Sprint 7**: Adjust previous modelling approaches (see [here](https://arxiv.org/pdf/1807.07155.pdf) and [here](https://www.nature.com/articles/s41598-019-42036-w)) to classify building valuations (pre-hazard) with training data labels from Sprint 5.
   - [ ] **Sprint 8**: Build machine learning model to predict property damage from geohazard using the loss-adjusted labelled images  from Japanese tsunami and pre-catastrophe valuation labels,
   - [ ] **Sprint 9**: Develop building-specific risk curves using to assess potential property damage given specific hazard and severity. 
 
