@@ -13,7 +13,7 @@ Please see this this [wiki page](https://github.com/ChristinaLast/reinventing-ca
 The achievement of these technical objectives would be completed through two-week long [sprints](https://www.atlassian.com/agile/scrum/sprints). The current EPICS and associated sprints suggest a PoC model for "best-in-class" vulnerability curves would be deliverable within a **6-month development plan**.  
 
 ### 🧱 EPIC 0 (Project Setup):
-  - [ ] **Sprint 1**: Complete Data model. See [here](https://dbdiagram.io/d/612aa49b825b5b0146e912f1)
+  - [ ] **Sprint 1**: Complete Data model. See [here](https://dbdiagram.io/d/612aa49b825b5b0146e912f1) for data model diagram (WIP).
   - [ ] **Sprint 2**: Setup subscription and migrate data model to chosen cloud storage provider.
   - [ ] **Sprint 3**: Setup DevOps tools for CI/CD, Configuration management, logging.
 
@@ -74,5 +74,15 @@ The achievement of these technical objectives would be completed through two-wee
     - Terraform
     - Docker 
 
-### 
-PoC outcomes would include having a searchable database of adaptation strategies with a defined relationship to risk (i.e. adaptation strategy A will reduce risk B by C % on property D). Please specify timelines, a potential architecture and the level of resources (including skillsets) necessary.
+### 💪 Skills
+- Technology
+  - Essential:
+    - Front-end web developer (if requiring a bespoke front-end dashboard, not part of the current EPICS)
+  - Nice-to-have:
+    - Back-end web developer
+- Expertise
+  - Essential:
+    - Loss adjuster (contracted for data labelling for one month)
+    - Civil Engineer (contracted for data labelling for one month)
+  - Nice-to-have:
+    - Climate modeller specialising in hazard risk prediction
