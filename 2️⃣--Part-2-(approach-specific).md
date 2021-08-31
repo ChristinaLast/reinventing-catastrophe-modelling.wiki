@@ -8,7 +8,7 @@ Please see this this [wiki page](https://github.com/ChristinaLast/reinventing-ca
 ### :hourglass_flowing_sand: Timeline
 The achievement of these technical objectives would be completed through two-week long [sprints](https://www.atlassian.com/agile/scrum/sprints). The current EPICS and associated sprints suggest a PoC model for "best-in-class" vulnerability curves would be deliverable within a **6-month development plan**.  
 
-### 🧱 EPIC 0 (Project Setup):
+### 🧱 EPIC 0 - Project Setup (3 * 2 week sprints):
   - [ ] **Sprint 1**: Complete Data model. See [here](https://dbdiagram.io/d/612aa49b825b5b0146e912f1) for data model diagram (WIP).
   - [ ] **Sprint 2**: Setup subscription and migrate data model to chosen cloud storage provider.
   - [ ] **Sprint 3**: Setup DevOps tools for CI/CD, Configuration management, logging.
@@ -41,7 +41,7 @@ The achievement of these technical objectives would be completed through two-wee
   - [ ] **Sprint 8**: Build machine learning model to predict property damage from geohazard using the loss-adjusted labelled images  from Japanese tsunami and pre-catastrophe valuation labels,
   - [ ] **Sprint 9**: Develop building-specific risk curves using to assess potential property damage given specific hazard and severity. 
 
-### 📡 [EPIC 3](https://github.com/ChristinaLast/reinventing-catastrophe-modelling/wiki/1%EF%B8%8F%E2%83%A3--Part-1-%28general%29/_edit#-epic-3-use-machine-learning-techniques-to-build-a-catastrophe-model-using-real-time-satellite-data)
+### 📡 [EPIC 3](https://github.com/ChristinaLast/reinventing-catastrophe-modelling/wiki/1%EF%B8%8F%E2%83%A3--Part-1-%28general%29/_edit#-epic-3-use-machine-learning-techniques-to-build-a-catastrophe-model-using-real-time-satellite-data) (3 * 2 week sprints)
   - [x] **Sprint 1**: Capture real-time satellite data from Google Earth Engine for relevant environmental, socio-demographic and economic variables (implemented [here](https://github.com/ChristinaLast/reinventing-catastrophe-modelling/blob/main/reinventing_catastrophe_modelling/src/load_ee_data.py)
   - [ ] **Sprint 2**: Gain access to pre-trained models for catastrophe simluation
   - [ ] **Sprint 3**: Develop a machine learning model to predict affected locations given: 
