@@ -10,3 +10,4 @@
 
 ## :open_book: Contents
 - [:one: Part 1 (general)](https://github.com/ChristinaLast/reinventing-catastrophe-modelling/wiki/1%EF%B8%8F⃣--Part-1-(general))
+- [:two: Part 2 (approach specific)](https://github.com/ChristinaLast/reinventing-catastrophe-modelling/wiki/2%EF%B8%8F%E2%83%A3--Part-2-(approach-specific))
