@@ -73,7 +73,7 @@ The achievement of these technical objectives would be completed through two-wee
 ### 💪 Skills
 - **Technology**
   - _Essential_:
-    - Front-end web developer (if requiring a bespoke front-end dashboard rather than existing product e.g. CARTO(https://carto.com/solutions/catastrophe-modeling/), not part of the current EPICS)
+    - Front-end web developer (if requiring a bespoke front-end dashboard rather than existing product e.g. [CARTO](https://carto.com/solutions/catastrophe-modeling/), not part of the current EPICS)
   - _Nice-to-have_:
     - Back-end web developer
 - **Expertise**
