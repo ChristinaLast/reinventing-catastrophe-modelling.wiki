@@ -1,5 +1,3 @@
-# 2️⃣ Part 2 (approach specific)
-
 > The efficacy of adaptation strategies is, amongst other variables, a function of socioeconomic factors and urbanisation. One HG approach we are exploring is a best- in-class, plug and play vulnerability curve library. In order to make the vulnerability curves best-in-class, we will be developing a new methodology which combines socioeconomic data with physical property data (partially inspired by this paper).
 > - What would you suggest as the product roadmap for developing this product to Proof of Concept (PoC)? PoC outcomes would include having a searchable database of adaptation strategies with a defined relationship to risk (i.e. adaptation strategy A will reduce risk B by C % on property D). Please specify timelines, a potential architecture and the level of resources (including skillsets) necessary.
 > - Some major features that we are looking to derive include population density, relative level of urbanisation and house value. From where would you suggest we derive these features and using which methods? Are there any considerations about data cleaning or file formats/sizes that you'd like to flag upfront?
