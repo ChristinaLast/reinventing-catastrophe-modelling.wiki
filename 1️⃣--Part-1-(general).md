@@ -3,8 +3,7 @@
 > - Suppose our "holy grail" (HG) solution for property loss estimation involves an exhaustive catalogue of cross-peril adaptation strategies for every residential property in the developing world combined with data detailing the level of risk reduction achieved.
 > - What sort of approaches could we explore in order to make the HG(s) possible?
 
-### Solution
-#### 🗺️ Stage 1. Extract crowdsourced information on all residential properties in the developing world using technologies such as OSM and [OSMnx](https://github.com/gboeing/osmnx)
+## 🗺️ EPIC 1. Extract crowdsourced information on all residential properties in the developing world using technologies such as OSM and [OSMnx](https://github.com/gboeing/osmnx)
 - Develop methods and measures for  Acquiring, Constructing, Analyzing, and Visualizing Complex Street Networks and Urban Form for **every** property in developing urban environments.
   - Recent [research](https://www.pnas.org/content/117/4/1941) suggests that not only is the severity of catastrophic events associated with the size of the hazard, but also the level of [unchecked urban sprawl](https://www.theguardian.com/world/2017/sep/02/flood-waters-rising-urban-development-climate-change) onto high-risk locations such as floodplains or unstable hillslopes.
 - Using geospatial querying extract all socio-demographic and economic information (e.g. census data) and match with the lowest level of geographic granularity
@@ -15,7 +14,7 @@
   - Visualize travel distance and travel time with isoline and isochrone maps
   - [Network-based clustering](https://geoffboeing.com/2018/04/network-based-spatial-clustering/) to identify network-constrained resources available
 
-#### :derelict_house: Stage 2. Extracting Google Streetview images and using supervised learning to assess pre and post-catastrope loss estimation
+## :derelict_house: EPIC 2. Extracting Google Streetview images and using supervised learning to assess pre and post-catastrope loss estimation
 - (Unlabelled) Training data ([>48,000 images pre-and post Japanese Tsumani](https://www.miraikioku.com/en/)) from pre-and post the Japanese earthquake in 2011
   - Hire Loss adjusters and civil engineers to label:
     - The construction material of the building
@@ -29,7 +28,7 @@
      - `Lat`, `Lon` location of the building centroid
      - Satellite data for the pixel containing the centroid (at lowest resolution possible) for the geohazard-related variables.
 
-#### 📡 Stage 3. Use Machine learning techniques to build a catastrophe model using real-time satellite data
+## 📡 EPIC 3. Use Machine learning techniques to build a catastrophe model using real-time satellite data
 - [Recent studies](https://www.nature.com/articles/s41598-020-69233-2) indicate that using machine learning techniques on satellite has been successful in predicting geohazard severity.
 - Capture real-time satellite data from [Google Earth Engine](https://developers.google.com/earth-engine/datasets) for relevant environmental, socio-demographic and economic variables:
   - 🔥 [Fire burn area classification](https://developers.google.com/earth-engine/datasets/catalog/ESA_CCI_FireCCI_5_1)
