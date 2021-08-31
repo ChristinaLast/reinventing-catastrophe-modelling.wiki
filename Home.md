@@ -9,4 +9,4 @@
 - :world_map: [Current solutions](https://carto.com/solutions/catastrophe-modeling/)
 
 ## :open_book: Contents
-- [:muscle: Motivations](https://github.com/ChristinaLast/reinventing-catastrophe-modelling/wiki/💪--Motivations)
+- [:one: Part 1 (general)](https://github.com/ChristinaLast/reinventing-catastrophe-modelling/wiki/1%EF%B8%8F⃣--Part-1-(general))
