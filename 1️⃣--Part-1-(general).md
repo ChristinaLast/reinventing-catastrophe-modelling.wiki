@@ -36,11 +36,13 @@
   - 🔥 [Fire burn area classification](https://developers.google.com/earth-engine/datasets/catalog/ESA_CCI_FireCCI_5_1)
   - 👥 [Demographic characteristics](https://developers.google.com/earth-engine/datasets/catalog/CIESIN_GPWv411_GPW_Basic_Demographic_Characteristics)
   - :world_map: [Land cover classification](https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_Landcover_100m_Proba-V-C3_Global)
+    - Derived land use classification based on satellite imagery this [paper](https://www.mdpi.com/2072-4292/13/15/2908)
   - :cityscape: [Human modification](https://developers.google.com/earth-engine/datasets/catalog/CSP_HM_GlobalHumanModification)
   - :chart_with_upwards_trend: [Climate data](https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_LAND_MONTHLY?hl=en#bands)
   - :earth_africa: [Satellite Imagery](https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LC08_C01_T1)
   - :sun_behind_rain_cloud: [Weather data](https://developers.google.com/earth-engine/datasets/catalog/NOAA_NWS_RTMA)
   - :night_with_stars: [Nighttime light](https://developers.google.com/earth-engine/datasets/catalog/NOAA_GFS0P25)
+    - [Paper](https://www.mdpi.com/2072-4292/13/2/314) showing "night-time" economy decrease in tourism locations in developing urban environments during COVID-19 lockdowns. Similar approach going be used for post-hazard economic analysis.
   - :mountain_snow: [Elevation data](https://developers.google.com/earth-engine/datasets/catalog/CSP_ERGo_1_0_Global_ALOS_mTPI?hl=en)
 - Gain access to pre-trained models for catastrophe simluation (such as [flood modelling](https://www.fathom.global/fathom-global))
 - Use time-series machine learning analysis to develop catastrophe risk predictions for:
