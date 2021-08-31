@@ -51,21 +51,21 @@ The achievement of these technical objectives would be completed through two-wee
 
 ### :building_construction: Architecture
 - Requirements 
-  - Backend):
+  - **Backend**:
     - Postgres relational database
     - Django framework
-  - Cloud Resource:
+  - **Cloud Resource**:
     - Cloud Storage
     - Compute Engine for model training
     - Google Streetview API subscription
-  - MLOps
+  - **MLOps**
     - MLFlow
     - BentoML
-  - Data Labelling
+  - **Data Labelling**
     - Amazon Mechanical Turk (if non-specialist labelling is required)
-  - CI/CD
+  - **CI/CD**
     - CircleCI/Github Actions
-  - Configuration management tools 
+  - **Configuration management tools**
     - Ansible
     - Terraform
     - Docker 
