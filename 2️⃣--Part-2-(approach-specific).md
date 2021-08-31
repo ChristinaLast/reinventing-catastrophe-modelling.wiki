@@ -51,10 +51,10 @@ The achievement of these technical objectives would be completed through two-wee
 
 ### :building_construction: Architecture
 - Requirements 
-  - **Backend**:
+  - **Backend**
     - Postgres relational database
     - Django framework
-  - **Cloud Resource**:
+  - **Cloud Resource**
     - Cloud Storage
     - Compute Engine for model training
     - Google Streetview API subscription
@@ -71,14 +71,14 @@ The achievement of these technical objectives would be completed through two-wee
     - Docker 
 
 ### 💪 Skills
-- Technology
-  - Essential:
+- **Technology**
+  - _Essential_:
     - Front-end web developer (if requiring a bespoke front-end dashboard, not part of the current EPICS)
-  - Nice-to-have:
+  - _Nice-to-have_:
     - Back-end web developer
-- Expertise
-  - Essential:
+- **Expertise**
+  - _Essential_:
     - Loss adjuster (contracted for data labelling for one month)
     - Civil Engineer (contracted for data labelling for one month)
-  - Nice-to-have:
+  - _Nice-to-have_:
     - Climate modeller specialising in hazard risk prediction
