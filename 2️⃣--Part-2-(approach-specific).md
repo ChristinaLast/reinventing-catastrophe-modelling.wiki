@@ -5,8 +5,6 @@
 ## Proof of Concept (PoC)?
 Please see this this [wiki page](https://github.com/ChristinaLast/reinventing-catastrophe-modelling/wiki/1%EF%B8%8F%E2%83%A3--Part-1-(general)) for stage-specific outcomes that would achieve PoC objectives.
 
-### [Stage 1](https://github.com/ChristinaLast/reinventing-catastrophe-modelling/wiki/1%EF%B8%8F%E2%83%A3--Part-1-(general)#%EF%B8%8F-stage-1-extract-crowdsourced-information-on-all-residential-properties-in-the-developing-world-using-technologies-such-as-osm-and-osmnx)
-
 ### :hourglass_flowing_sand: Timeline
 The achievement of these technical objectives would be completed through two-week long [sprints](https://www.atlassian.com/agile/scrum/sprints). The current EPICS and associated sprints suggest a PoC model for "best-in-class" vulnerability curves would be deliverable within a **6-month development plan**.  
 
