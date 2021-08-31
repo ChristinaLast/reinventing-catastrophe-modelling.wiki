@@ -1,4 +1,4 @@
-# :ocean: Welcome to the reinventing-catastrophe-modelling wiki!
+# :ocean: Welcome to the `reinventing-catastrophe-modelling` wiki!
 
 ## 🔗 Quick Links
 - :tada: [Github Repo](https://github.com/ChristinaLast/reinventing-catastrophe-modelling)
