@@ -21,7 +21,7 @@
     - The value of the building precatastrophe
     - The damage incurred in the building images (exterior, interior and contents if possible)
     - The amount paid (and % of value lost) in insurance (per damage). 
-- Experiment with [pre-trained models](https://arxiv.org/pdf/1807.07155.pdf) which predict house value from streetview images. 
+- Experiment with labelled [image datasets](https://data.mendeley.com/datasets/8by7r5szcn/1) containing information on building attributes for hazard (seismic) performance, and [pre-trained models](https://arxiv.org/pdf/1807.07155.pdf) which predict house value from streetview images. 
 - Combine the loss-adjusted labels from Japanese tsunami and pre-catastrophe valuation labels, build a supervised machine learning classification algorithm to assess potential property damage given a pre-catastrophe streetview building image.
   -  Develop [vulnerability curves](https://www.sciencedirect.com/science/article/abs/pii/S2352710220335646) to assess potential damage for a given geohazard (for different severity levels) for each individual building given:
      - Streetview image of building 
