@@ -29,11 +29,11 @@ The achievement of these technical objectives would be completed through two-wee
   - [X] **Sprint 1**: Image download module and relationship with each building centroid (implemented [here](https://github.com/ChristinaLast/reinventing-catastrophe-modelling/blob/main/reinventing_catastrophe_modelling/src/get_google_streetview.py)).
   - [ ] **Sprint 2**: Module to image stitch the panoramas and extract building segment of image (using [building classification computer vision algorithms](https://www.sciencedirect.com/science/article/pii/S0924271618300352)).
   - [ ] **Sprint 3**: Using [pre-and post tsunami photos](https://www.miraikioku.com/en/) to develop a training dataset of building 
-  - [ ] **Sprint 4**: Hire Loss adjusters and civil engineers to label: 
+  - [ ] **Sprint 4**: Hire Loss adjusters and civil engineers to label the [pre-and post tsunami photos](https://www.miraikioku.com/en/) for: 
     - construction material
     - building valuation
     - % loss of building valuation (post-hazard)
-  - [ ] **Sprint 5**: Using the building segment of each google streetview images label, Loss adjusters and civil engineers to label:
+  - [ ] **Sprint 5**: Using the building segment of each pre/non-geohazard google streetview images label, Loss adjusters and civil engineers to label:
     - construction material
     - valuation for buildings (outside of Japan, to get variety of building materials and architectural styles).
   - [ ] **Sprint 6**: Implement MLOps tool for model experimentation (e.g. mlflow)
