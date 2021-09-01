@@ -14,7 +14,7 @@ The achievement of these technical objectives would be completed through two-wee
   - [ ] **Sprint 3**: Setup DevOps tools for CI/CD, Configuration management, logging.
 
 ### 🗺️ [EPIC 1](https://github.com/ChristinaLast/reinventing-catastrophe-modelling/wiki/1%EF%B8%8F%E2%83%A3--Part-1-(general)#%EF%B8%8F-stage-1-extract-crowdsourced-information-on-all-residential-properties-in-the-developing-world-using-technologies-such-as-osm-and-osmnx) (4 * 2 week sprints): 
-  - [ ] **Sprint 1**: Build a pipeline to extract building footprints, calculate their centroids and their nearest associated point on the road network (see WIP pipeline [here](https://github.com/ChristinaLast/reinventing-catastrophe-modelling/blob/main/reinventing_catastrophe_modelling/src/generate_building_centroids.py).
+  - [ ] **Sprint 1**: Build a pipeline to extract building footprints, calculate their centroids and their nearest associated point on the road network (see WIP pipeline [here](https://github.com/ChristinaLast/reinventing-catastrophe-modelling/blob/main/reinventing_catastrophe_modelling/src/generate_building_centroids.py)).
   - [ ] **Sprint 2**: Calculate travel times based on nearest associated point for multiple travel modes to critical facilities (elements of the infrastructure that support essential services in a society). They include such things as:
      - transport systems
      - air and sea ports
@@ -22,7 +22,7 @@ The achievement of these technical objectives would be completed through two-wee
      - water and communications systems
      - hospitals and health clinics
      - centres for fire, police and public administration services.
- - [ ] **Sprint 3**: Using neighourhood clustering techniques identify buildings/clusters of facilities that will be cut off given meterological geohazard occurance (e.g. storm or flooding events).
+ - [ ] **Sprint 3**: Using neighourhood clustering techniques identify buildings/clusters of facilities that will be cut off given meterological geohazard occurance (e.g. storm/flooding and fire events).
  - [ ] **Sprint 4**: Generate [centrality statistics](https://geoffboeing.com/2018/01/urban-street-network-centrality/) to identify if builsing is located in a neighbourhood classified as "urban sprawl"
 
 ### 🏚️ [EPIC 2](https://github.com/ChristinaLast/reinventing-catastrophe-modelling/wiki/1%EF%B8%8F%E2%83%A3--Part-1-(general)#derelict_house-stage-2-extracting-google-streetview-images-and-using-supervised-learning-to-assess-pre-and-post-catastrope-loss-estimation) (9 * 2 week sprints):
