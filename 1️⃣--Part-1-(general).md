@@ -14,7 +14,7 @@
   - Visualize travel distance and travel time with isoline and isochrone maps
   - [Network-based clustering](https://geoffboeing.com/2018/04/network-based-spatial-clustering/) to identify network-constrained resources available
 
-## :derelict_house: EPIC 2. Extracting Google Streetview images and using supervised learning to assess pre and post-catastrope loss estimation
+## 🏚️ EPIC 2. Extracting Google Streetview images and using supervised learning to assess pre and post-catastrope loss estimation
 - (Unlabelled) Training data ([>48,000 images pre-and post Japanese Tsumani](https://www.miraikioku.com/en/)) from pre-and post the Japanese earthquake in 2011
   - Hire Loss adjusters and civil engineers to label:
     - The construction material of the building
