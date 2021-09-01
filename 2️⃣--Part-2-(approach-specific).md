@@ -23,7 +23,7 @@ The achievement of these technical objectives would be completed through two-wee
      - hospitals and health clinics
      - centres for fire, police and public administration services.
  - [ ] **Sprint 3**: Using neighourhood clustering techniques identify buildings/clusters of facilities that will be cut off given meterological geohazard occurance (e.g. storm/flooding and fire events).
- - [ ] **Sprint 4**: Generate [centrality statistics](https://geoffboeing.com/2018/01/urban-street-network-centrality/) to identify if builsing is located in a neighbourhood classified as "urban sprawl"
+ - [ ] **Sprint 4**: Generate [centrality statistics](https://geoffboeing.com/2018/01/urban-street-network-centrality/) to identify if building is located in a neighbourhood classified as "urban sprawl"
 
 ### 🏚️ [EPIC 2](https://github.com/ChristinaLast/reinventing-catastrophe-modelling/wiki/1%EF%B8%8F%E2%83%A3--Part-1-(general)#derelict_house-stage-2-extracting-google-streetview-images-and-using-supervised-learning-to-assess-pre-and-post-catastrope-loss-estimation) (9 * 2 week sprints):
   - [X] **Sprint 1**: Image download module and relationship with each building centroid (implemented [here](https://github.com/ChristinaLast/reinventing-catastrophe-modelling/blob/main/reinventing_catastrophe_modelling/src/get_google_streetview.py)).
@@ -37,9 +37,9 @@ The achievement of these technical objectives would be completed through two-wee
     - construction material
     - valuation for buildings (outside of Japan, to get variety of building materials and architectural styles).
   - [ ] **Sprint 6**: Implement MLOps tool for model experimentation (e.g. mlflow)
-  - [ ] **Sprint 7**: Adjust previous modelling approaches (see [here](https://arxiv.org/pdf/1807.07155.pdf) and [here](https://www.nature.com/articles/s41598-019-42036-w)) to classify building valuations (pre-hazard) with training data labels from Sprint 5.
+  - [ ] **Sprint 7**: Adjust previous modelling approaches (see [here](https://arxiv.org/pdf/1807.07155.pdf) and [here](https://www.nature.com/articles/s41598-019-42036-w)) to classify building valuations (non/pre-hazard) with training data labels from Sprint 5.
   - [ ] **Sprint 8**: Build machine learning model to predict property damage from geohazard using the loss-adjusted labelled images  from Japanese tsunami and pre-catastrophe valuation labels,
-  - [ ] **Sprint 9**: Develop building-specific risk curves using to assess potential property damage given specific hazard and severity. 
+
 
 ### 📡 [EPIC 3](https://github.com/ChristinaLast/reinventing-catastrophe-modelling/wiki/1%EF%B8%8F%E2%83%A3--Part-1-%28general%29/_edit#-epic-3-use-machine-learning-techniques-to-build-a-catastrophe-model-using-real-time-satellite-data) (3 * 2 week sprints)
   - [x] **Sprint 1**: Capture real-time satellite data from Google Earth Engine for relevant environmental, socio-demographic and economic variables (implemented [here](https://github.com/ChristinaLast/reinventing-catastrophe-modelling/blob/main/reinventing_catastrophe_modelling/src/load_ee_data.py)
@@ -48,6 +48,7 @@ The achievement of these technical objectives would be completed through two-wee
     - a specific geohazard  (NOTE: Separate sprint required for each hazard)
     - a specific time horizon (NOTE: Separate sprint required for prediction of long term vs. short term hazard occurence)
     - a specific location
+  - [ ] **Sprint 4**: Develop building-specific risk curves using the ML models developed from sprint 7 and 8 from EPIC 2 and the hazard prediction model from sprint 3 (SPIC 3) to assess potential property damage given specific hazard and severity. 
 
 ### :building_construction: Architecture
 - Requirements 
